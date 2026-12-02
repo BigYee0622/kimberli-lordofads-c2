@@ -1,638 +1,639 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="zh-CN">
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1" />
-  <title>FrameCraft Studio — Selected Work</title>
-  <meta name="description" content="Standing portfolio of AI-assisted product video: two 9:16 ecommerce spots and a 16:9 widescreen studio animation." />
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Kimberli Tail · 作品集 · 2026年12月</title>
+  <meta name="description" content="Kimberli Tail 公开作品集，2026 年 12 月更新。泡芙啵啵、露墨记、青屿饮三件数字商品（建议定价 ¥99），iPhone 预约应用概念套装，雷电防护全息可视化静帧，以及 AeroSip、LumaGlow、Orbita 成片。">
   <style>
     :root {
-      --bg: #0b0d10;
-      --bg-elev: #12161c;
-      --bg-card: #161b22;
-      --border: #2a323d;
-      --text: #e8edf4;
-      --muted: #9aa6b5;
-      --accent: #5b8cff;
-      --accent-hover: #7aa3ff;
-      --accent-soft: rgba(91, 140, 255, 0.14);
-      --green: #3ecf8e;
-      --radius: 14px;
-      --shadow: 0 12px 40px rgba(0, 0, 0, 0.35);
-      --max: 1080px;
-      --font: "Inter", system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+      --bg: #f3efe8;
+      --bg-card: #fbf8f3;
+      --ink: #1b1814;
+      --muted: #5c574e;
+      --line: #d8d0c4;
+      --accent: #2f4f4a;
+      --accent-soft: #e4ece9;
+      --coral: #c4653a;
+      --warn: #8a5a2b;
+      --shadow: 0 18px 40px rgba(27, 24, 20, 0.07);
     }
-
-    * { box-sizing: border-box; margin: 0; padding: 0; }
+    * { box-sizing: border-box; }
+    html, body { margin: 0; padding: 0; background: var(--bg); color: var(--ink); }
     html { scroll-behavior: smooth; }
     body {
-      font-family: var(--font);
-      background: var(--bg);
-      color: var(--text);
-      line-height: 1.55;
-      -webkit-font-smoothing: antialiased;
+      font-family: "Source Han Sans SC", "Noto Sans SC", "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", ui-sans-serif, system-ui, sans-serif;
+      font-size: 17px;
+      line-height: 1.7;
+      letter-spacing: 0.01em;
     }
-    a { color: var(--accent); text-decoration: none; }
-    a:hover { color: var(--accent-hover); }
-
-    .wrap {
-      width: min(100% - 2rem, var(--max));
-      margin-inline: auto;
+    h1, h2, h3 {
+      font-family: "Songti SC", "Noto Serif CJK SC", "Source Han Serif SC", "Iowan Old Style", Palatino, Georgia, serif;
+      font-weight: 600;
+      letter-spacing: 0.01em;
+      line-height: 1.25;
+      margin: 0;
     }
+    a { color: var(--accent); }
+    [id] { scroll-margin-top: 76px; }
+    img { max-width: 100%; height: auto; }
+    .wrap { width: min(1120px, calc(100% - 48px)); margin: 0 auto; }
 
-    /* Header */
-    header.site {
+    nav.bar {
       position: sticky;
       top: 0;
-      z-index: 40;
+      z-index: 20;
+      background: rgba(243, 239, 232, 0.92);
       backdrop-filter: blur(12px);
-      background: rgba(11, 13, 16, 0.82);
-      border-bottom: 1px solid var(--border);
+      border-bottom: 1px solid var(--line);
     }
-    .nav {
+    .nav-inner {
       display: flex;
       align-items: center;
       justify-content: space-between;
-      padding: 0.9rem 0;
-      gap: 1rem;
+      gap: 16px;
+      min-height: 58px;
     }
     .brand {
-      display: flex;
-      align-items: center;
-      gap: 0.65rem;
-      color: var(--text);
+      color: var(--ink);
+      text-decoration: none;
       font-weight: 650;
-      letter-spacing: -0.02em;
+      letter-spacing: 0.01em;
     }
-    .brand-mark {
-      width: 28px;
-      height: 28px;
-      border-radius: 8px;
-      background: linear-gradient(135deg, var(--accent), #9b7bff);
-      display: grid;
-      place-items: center;
-      font-size: 0.75rem;
-      font-weight: 800;
-      color: #fff;
+    .nav-links { display: flex; flex-wrap: wrap; gap: 8px 16px; }
+    .nav-links a {
+      color: var(--muted);
+      text-decoration: none;
+      font-size: 14px;
     }
-    .nav-links {
+    .nav-links a:hover { color: var(--ink); }
+
+    header.hero {
+      padding: 64px 0 40px;
+      border-bottom: 1px solid var(--line);
+    }
+    .kicker {
       display: flex;
-      align-items: center;
-      gap: 1.25rem;
-      font-size: 0.92rem;
+      justify-content: space-between;
+      align-items: baseline;
+      gap: 16px;
+      font-size: 12px;
+      letter-spacing: 0.16em;
+      text-transform: uppercase;
+      color: var(--muted);
+      margin-bottom: 22px;
     }
-    .nav-links a { color: var(--muted); }
-    .nav-links a:hover { color: var(--text); }
+    h1 { font-size: clamp(40px, 6vw, 68px); }
+    .subtitle { margin-top: 18px; max-width: 38em; color: var(--muted); font-size: 18px; }
+    .subtitle strong { color: var(--ink); font-weight: 600; }
+    .hero-actions { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 26px; }
     .btn {
       display: inline-flex;
       align-items: center;
       justify-content: center;
-      gap: 0.4rem;
-      padding: 0.65rem 1.15rem;
+      padding: 10px 16px;
       border-radius: 999px;
-      font-weight: 600;
-      font-size: 0.92rem;
-      border: 1px solid transparent;
-      cursor: pointer;
-      transition: background 0.15s, border-color 0.15s, color 0.15s, transform 0.15s;
-    }
-    .btn:active { transform: translateY(1px); }
-    .btn-primary {
       background: var(--accent);
-      color: #fff;
+      color: #fbf8f3;
+      text-decoration: none;
+      font-size: 14px;
+      letter-spacing: 0.02em;
     }
-    .btn-primary:hover {
-      background: var(--accent-hover);
-      color: #fff;
-    }
-    .btn-ghost {
+    .btn:hover { color: #fff; }
+    .btn.ghost {
       background: transparent;
-      color: var(--text);
-      border-color: var(--border);
+      color: var(--ink);
+      border: 1px solid var(--line);
     }
-    .btn-ghost:hover {
-      border-color: var(--muted);
-      color: #fff;
-    }
+    .btn.ghost:hover { border-color: var(--accent); color: var(--accent); }
 
-    /* Hero */
-    .hero {
-      padding: 4.5rem 0 3.25rem;
-      position: relative;
+    section { padding: 64px 0; border-bottom: 1px solid var(--line); }
+    section h2 { font-size: 28px; margin-bottom: 18px; }
+    .intro p { max-width: 46em; }
+    .methods { display: grid; grid-template-columns: repeat(3, 1fr); gap: 16px; margin-top: 28px; list-style: none; padding: 0; }
+    .methods li {
+      background: var(--bg-card);
+      border: 1px solid var(--line);
+      border-radius: 16px;
+      padding: 18px 20px;
+      box-shadow: var(--shadow);
+      font-size: 15px;
     }
-    .hero::before {
-      content: "";
-      position: absolute;
-      inset: -20% 10% auto;
-      height: 380px;
-      background: radial-gradient(ellipse at center, rgba(91,140,255,0.18), transparent 65%);
-      pointer-events: none;
-      z-index: -1;
-    }
-    .eyebrow {
-      display: inline-flex;
-      align-items: center;
-      gap: 0.45rem;
-      padding: 0.3rem 0.7rem;
-      border-radius: 999px;
-      background: var(--accent-soft);
-      color: var(--accent-hover);
-      font-size: 0.78rem;
-      font-weight: 600;
-      letter-spacing: 0.04em;
-      text-transform: uppercase;
-      margin-bottom: 1.1rem;
-    }
-    .eyebrow .dot {
-      width: 6px; height: 6px; border-radius: 50%;
-      background: var(--green);
-      box-shadow: 0 0 0 3px rgba(62, 207, 142, 0.25);
-    }
-    h1 {
-      font-size: clamp(2rem, 4.5vw, 3rem);
-      line-height: 1.15;
-      letter-spacing: -0.03em;
-      font-weight: 750;
-      max-width: 18ch;
-      margin-bottom: 1rem;
-    }
-    .hero-lead {
-      color: var(--muted);
-      font-size: 1.08rem;
-      max-width: 42rem;
-      margin-bottom: 1.75rem;
-    }
-    .hero-lead strong { color: var(--text); font-weight: 600; }
-    .hero-actions {
-      display: flex;
-      flex-wrap: wrap;
-      gap: 0.75rem;
-      margin-bottom: 2.25rem;
-    }
-    .meta-row {
-      display: flex;
-      flex-wrap: wrap;
-      gap: 0.6rem 1.4rem;
-      color: var(--muted);
-      font-size: 0.88rem;
-    }
-    .meta-row span {
-      display: inline-flex;
-      align-items: center;
-      gap: 0.4rem;
-    }
-    .meta-row .check {
-      color: var(--green);
-      font-weight: 700;
-    }
-
-    /* Section */
-    section.work { padding: 1rem 0 3.5rem; }
     .section-head {
       display: flex;
-      align-items: end;
       justify-content: space-between;
-      gap: 1rem;
-      margin-bottom: 1.5rem;
-      flex-wrap: wrap;
+      align-items: end;
+      gap: 16px;
+      margin-bottom: 28px;
     }
-    .section-head h2 {
-      font-size: 1.35rem;
-      letter-spacing: -0.02em;
-    }
-    .section-head p {
-      color: var(--muted);
-      font-size: 0.92rem;
-    }
-
-    /* Project cards */
-    .projects {
-      display: grid;
-      gap: 1.75rem;
-    }
-    .project {
-      display: grid;
-      grid-template-columns: minmax(180px, 280px) 1fr;
-      gap: 1.5rem;
+    .section-head p { margin: 8px 0 0; color: var(--muted); max-width: 38em; font-size: 15px; }
+    .year { font-size: 12px; letter-spacing: 0.14em; text-transform: uppercase; color: var(--muted); }
+    .grid-3 { display: grid; grid-template-columns: repeat(3, 1fr); gap: 20px; }
+    article.card {
       background: var(--bg-card);
-      border: 1px solid var(--border);
-      border-radius: var(--radius);
-      padding: 1.25rem;
+      border: 1px solid var(--line);
+      border-radius: 20px;
+      overflow: hidden;
+      box-shadow: var(--shadow);
+      display: flex;
+      flex-direction: column;
+    }
+    article.card .body { padding: 22px 22px 24px; }
+    article.card h3 { font-size: 24px; margin-bottom: 6px; }
+    article.card h3 a { color: inherit; text-decoration: none; }
+    article.card h3 a:hover { color: var(--accent); }
+    .en { color: var(--muted); font-size: 13px; letter-spacing: 0.06em; margin-bottom: 12px; }
+    .price {
+      font-variant-numeric: tabular-nums;
+      font-size: 15px;
+      color: var(--accent);
+      font-weight: 650;
+      margin-bottom: 10px;
+    }
+    article.card p { margin: 0 0 12px; font-size: 15px; color: #2a2622; }
+    article.card ul { margin: 0; padding-left: 1.1em; font-size: 14px; color: var(--muted); }
+    article.card li { margin: 0 0 4px; }
+    .cover { background: #eee; border-bottom: 1px solid var(--line); }
+    .cover img { width: 100%; height: auto; display: block; }
+    .case-copy { max-width: 46em; margin-bottom: 28px; }
+    .case-copy p { margin: 12px 0 0; }
+    .frame {
+      background: var(--bg-card);
+      padding: 16px;
+      border-radius: 16px;
+      border: 1px solid var(--line);
+    }
+    .frame img { width: 100%; height: auto; display: block; border-radius: 8px; }
+    .split { display: grid; grid-template-columns: 1.4fr 0.8fr; gap: 16px; margin-top: 16px; }
+    .banner-frame {
+      background: #161311;
+      padding: 20px;
+      border-radius: 16px;
+      margin-top: 16px;
+    }
+    .banner-frame img { width: min(100%, 728px); height: auto; display: block; border-radius: 6px; }
+    .zy-grid { display: grid; grid-template-columns: 1.4fr 1fr; gap: 16px; }
+    .zy-grid .stack { display: grid; gap: 16px; }
+    .zy-grid img { width: 100%; border-radius: 16px; display: block; }
+    .caption { margin-top: 8px; font-size: 12px; color: var(--muted); }
+    .trans-board {
+      background:
+        linear-gradient(45deg, #efe6d6 25%, transparent 25%),
+        linear-gradient(-45deg, #efe6d6 25%, transparent 25%),
+        linear-gradient(45deg, transparent 75%, #efe6d6 75%),
+        linear-gradient(-45deg, transparent 75%, #efe6d6 75%);
+      background-size: 24px 24px;
+      background-position: 0 0, 0 12px, 12px -12px, -12px 0;
+      background-color: #f6ead6;
+      border-radius: 16px;
+      overflow: hidden;
+      border: 1px solid var(--line);
+    }
+    .trans-board img { width: 100%; height: auto; display: block; }
+    .poses { display: grid; grid-template-columns: repeat(4, 1fr); gap: 12px; margin-top: 12px; }
+    .poses .trans-board { padding: 8px; }
+    .detail { margin-top: 48px; }
+    .detail h3 { font-size: 22px; margin-bottom: 8px; }
+    .detail .lead { color: var(--muted); font-size: 14px; margin: 0 0 16px; }
+    .notice {
+      margin: 12px 0 0;
+      padding: 12px 14px;
+      background: #f7efe4;
+      border: 1px solid #e4d3bb;
+      border-radius: 12px;
+      color: var(--warn);
+      font-size: 13px;
+      line-height: 1.65;
+    }
+    .vid-wrap {
+      max-width: 360px;
+      background: #161311;
+      border-radius: 16px;
+      overflow: hidden;
+      border: 1px solid var(--line);
+    }
+    .vid-wrap video { width: 100%; height: auto; display: block; background: #111; }
+    .vid-wrap .play-note { color: #e6ddd0; padding: 0 12px 10px; }
+    .lumo-stills { display: grid; grid-template-columns: 1fr 1.4fr; gap: 16px; margin-bottom: 16px; }
+    .lumo-small { display: flex; flex-wrap: wrap; gap: 12px; align-items: flex-start; margin: 12px 0 20px; }
+    .lumo-small img { display: block; border-radius: 8px; border: 1px solid var(--line); background: var(--bg-card); }
+    .media-row { display: grid; grid-template-columns: 360px 1fr; gap: 24px; align-items: start; }
+    .play-note { margin: 8px 0 0; font-size: 12px; color: var(--muted); }
+
+    .films { display: grid; gap: 28px; }
+    article.film {
+      display: grid;
+      grid-template-columns: 280px 1fr;
+      gap: 28px;
+      align-items: start;
+      background: var(--bg-card);
+      border: 1px solid var(--line);
+      border-radius: 20px;
+      padding: 22px;
       box-shadow: var(--shadow);
     }
-    .project.wide {
-      grid-template-columns: minmax(280px, 1.4fr) 1fr;
-    }
-    .video-shell.wide {
-      aspect-ratio: 16 / 9;
-      max-width: none;
-    }
-    @media (max-width: 760px) {
-      .project,
-      .project.wide {
-        grid-template-columns: 1fr;
-      }
-      .nav-links .hide-sm { display: none; }
-      h1 { max-width: none; }
-    }
-
-    .video-shell {
-      position: relative;
-      background: #000;
-      border-radius: 12px;
-      overflow: hidden;
-      aspect-ratio: 9 / 16;
-      border: 1px solid var(--border);
-      max-width: 280px;
-      margin-inline: auto;
-      width: 100%;
-    }
-    .video-shell video {
-      width: 100%;
-      height: 100%;
-      object-fit: cover;
-      display: block;
-      background: #000;
-    }
-    .badge {
-      position: absolute;
-      top: 10px;
-      left: 10px;
-      z-index: 2;
-      font-size: 0.7rem;
-      font-weight: 700;
-      letter-spacing: 0.04em;
-      text-transform: uppercase;
-      padding: 0.28rem 0.55rem;
-      border-radius: 6px;
-      background: rgba(0,0,0,0.65);
-      color: #fff;
-      backdrop-filter: blur(6px);
-    }
-
-    .project-body { display: flex; flex-direction: column; gap: 0.85rem; min-width: 0; }
-    .tags {
-      display: flex;
-      flex-wrap: wrap;
-      gap: 0.4rem;
-    }
+    article.film.wide { grid-template-columns: minmax(280px, 1.35fr) 1fr; }
+    article.film .vid-wrap { max-width: 280px; }
+    article.film.wide .vid-wrap { max-width: none; }
+    .tags { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 10px; }
     .tag {
-      font-size: 0.72rem;
-      font-weight: 600;
-      color: var(--accent-hover);
+      font-size: 12px;
+      font-weight: 650;
+      color: var(--accent);
       background: var(--accent-soft);
-      padding: 0.22rem 0.55rem;
+      padding: 3px 10px;
       border-radius: 999px;
     }
-    .project-body h3 {
-      font-size: 1.25rem;
-      letter-spacing: -0.02em;
-    }
-    .project-body .blurb {
-      color: var(--muted);
-      font-size: 0.95rem;
-    }
+    article.film h3 { font-size: 24px; margin-bottom: 10px; }
+    article.film .blurb { margin: 0 0 14px; font-size: 15px; }
     .process {
-      margin-top: 0.25rem;
-      background: var(--bg-elev);
-      border: 1px solid var(--border);
-      border-radius: 10px;
-      padding: 0.9rem 1rem;
+      background: #f6f1e8;
+      border: 1px solid var(--line);
+      border-radius: 12px;
+      padding: 14px 16px;
     }
     .process h4 {
-      font-size: 0.78rem;
+      margin: 0 0 8px;
+      font-family: inherit;
+      font-size: 12px;
+      letter-spacing: 0.08em;
       text-transform: uppercase;
-      letter-spacing: 0.06em;
       color: var(--muted);
-      margin-bottom: 0.55rem;
-    }
-    .beats {
-      list-style: none;
-      display: grid;
-      gap: 0.35rem;
-      font-size: 0.9rem;
-    }
-    .beats li {
-      display: grid;
-      grid-template-columns: 5.5rem 1fr;
-      gap: 0.5rem;
-    }
-    .beats .label {
-      color: var(--accent-hover);
       font-weight: 650;
-      font-size: 0.82rem;
     }
+    .beats { list-style: none; margin: 0; padding: 0; display: grid; gap: 6px; font-size: 14px; }
+    .beats li { display: grid; grid-template-columns: 6.6rem 1fr; gap: 8px; }
+    .beats .label { color: var(--accent); font-weight: 650; }
     .beats .desc { color: var(--muted); }
     .specs {
       display: flex;
       flex-wrap: wrap;
-      gap: 0.75rem 1.25rem;
-      font-size: 0.82rem;
+      gap: 8px 16px;
+      margin: 14px 0 0;
+      font-size: 13px;
       color: var(--muted);
-      margin-top: auto;
-      padding-top: 0.35rem;
     }
-    .specs strong { color: var(--text); font-weight: 600; }
+    .specs strong { color: var(--ink); font-weight: 650; }
 
-    /* Skills strip */
-    .skills {
-      padding: 0 0 3.5rem;
-    }
-    .skills-grid {
-      display: grid;
-      grid-template-columns: repeat(3, 1fr);
-      gap: 1rem;
-    }
-    @media (max-width: 700px) {
-      .skills-grid { grid-template-columns: 1fr; }
-    }
-    .skill-card {
-      background: var(--bg-elev);
-      border: 1px solid var(--border);
-      border-radius: 12px;
-      padding: 1.1rem 1.15rem;
-    }
-    .skill-card h3 {
-      font-size: 0.98rem;
-      margin-bottom: 0.35rem;
-    }
-    .skill-card p {
-      color: var(--muted);
-      font-size: 0.88rem;
-    }
-
-    /* Contact */
-    #contact {
-      padding: 0 0 4rem;
-    }
-    .contact-box {
-      background: linear-gradient(160deg, rgba(91,140,255,0.12), transparent 55%), var(--bg-card);
-      border: 1px solid var(--border);
-      border-radius: var(--radius);
-      padding: 2rem 1.75rem;
-      display: flex;
-      flex-wrap: wrap;
-      align-items: center;
-      justify-content: space-between;
-      gap: 1.25rem;
-    }
-    .contact-box h2 {
-      font-size: 1.35rem;
-      letter-spacing: -0.02em;
-      margin-bottom: 0.35rem;
-    }
-    .contact-box p { color: var(--muted); max-width: 36rem; font-size: 0.95rem; }
-    .contact-actions { display: flex; flex-wrap: wrap; gap: 0.65rem; }
-
-    /* Footer */
+    #contact p { max-width: 40em; color: var(--muted); margin: 0; }
     footer.site {
-      border-top: 1px solid var(--border);
-      padding: 1.5rem 0 2.25rem;
+      padding: 28px 0 56px;
       color: var(--muted);
-      font-size: 0.85rem;
+      font-size: 14px;
     }
     footer.site .foot {
       display: flex;
-      flex-wrap: wrap;
-      gap: 0.75rem 1.5rem;
       justify-content: space-between;
-      align-items: center;
+      gap: 16px;
+      flex-wrap: wrap;
     }
-    footer.site a { color: var(--muted); }
-    footer.site a:hover { color: var(--accent-hover); }
+
+    @media (max-width: 900px) {
+      .poses, .lumo-stills, .media-row, .grid-3, .methods, .split, .zy-grid,
+      article.film, article.film.wide { grid-template-columns: 1fr; }
+      article.film .vid-wrap, .vid-wrap { max-width: 420px; }
+      .kicker, .section-head, .nav-inner { flex-direction: column; align-items: flex-start; }
+      section { padding: 48px 0; }
+      .beats li { grid-template-columns: 1fr; gap: 0; }
+      [id] { scroll-margin-top: 124px; }
+    }
   </style>
 </head>
 <body>
-  <header class="site">
-    <div class="wrap nav">
-      <a class="brand" href="#top" aria-label="Home">
-        <span class="brand-mark" aria-hidden="true">EA</span>
-        <span>FrameCraft Studio</span>
-      </a>
-      <nav class="nav-links" aria-label="Primary">
-        <a class="hide-sm" href="#work">Work</a>
-        <a class="hide-sm" href="#skills">Skills</a>
-        <a class="btn btn-primary" href="#contact">Contact</a>
-      </nav>
+  <nav class="bar" aria-label="页内">
+    <div class="wrap nav-inner">
+      <a class="brand" href="#top">Kimberli Tail</a>
+      <div class="nav-links">
+        <a href="#products">商品</a>
+        <a href="#cases">概念与场景</a>
+        <a href="#films">成片</a>
+        <a href="#contact">联系</a>
+      </div>
+    </div>
+  </nav>
+
+  <header class="hero" id="top">
+    <div class="wrap">
+      <div class="kicker"><span>Kimberli Tail</span><span>December 2026</span></div>
+      <h1>Kimberli Tail</h1>
+      <p class="subtitle">品牌角色、App 推广视觉与产品广告样片的商业视觉作者。<strong>2026 年 12 月</strong>公开作品集：三件新的数字商品，两个方向性案例，以及三支既有成片。</p>
+      <div class="hero-actions">
+        <a class="btn" href="#products">看三件新品</a>
+        <a class="btn ghost" href="#cases">概念与场景</a>
+        <a class="btn ghost" href="#films">既有成片</a>
+      </div>
     </div>
   </header>
 
-  <main id="top">
-    <section class="hero">
-      <div class="wrap">
-        <p class="eyebrow"><span class="dot" aria-hidden="true"></span> Portfolio · Product video</p>
-        <h1>CTA-strong product ads, cut for conversion</h1>
-        <p class="hero-lead">
-          <strong>AI-assisted product video</strong> for ecommerce and studio spots:
-          pain → product → proof → <strong>CTA</strong>. Selected work below — two 9:16 vertical spots (~15s)
-          and one 16:9 widescreen animation (~18s).
-        </p>
-        <div class="hero-actions">
-          <a class="btn btn-primary" href="#work">View selected work</a>
-          <a class="btn btn-ghost" href="mailto:hello@framecraft.studio?subject=Portfolio%20inquiry">Get in touch</a>
-        </div>
-        <div class="meta-row" role="list">
-          <span role="listitem"><span class="check" aria-hidden="true">✓</span> Two 9:16 vertical spots</span>
-          <span role="listitem"><span class="check" aria-hidden="true">✓</span> One 16:9 widescreen animation</span>
-          <span role="listitem"><span class="check" aria-hidden="true">✓</span> Before/after &amp; CTA edits</span>
-          <span role="listitem"><span class="check" aria-hidden="true">✓</span> AI-assisted workflow</span>
+  <section class="intro" id="about">
+    <div class="wrap">
+      <h2>关于</h2>
+      <p>我是 Kimberli Tail，一名商业视觉作者。工作集中在品牌角色与可售视觉包、App 推广静帧与短预览、产品广告样片，以及三维场景可视化，也包括既有的电商短片与工作室规格片。做法是先锁定交付边界，再在边界内把画面做干净、可核对：角色讲识别度，推广讲信息层级，样片讲质感与节奏。2026 年 12 月这批收录三件数字商品，工具链为 Grok Imagine；页末保留 AeroSip、LumaGlow 与 Orbita。</p>
+      <ul class="methods">
+        <li>先定交付边界，再谈画面风格。</li>
+        <li>位图与样片如实标注，不夸大。</li>
+        <li>少量文字微调另议 1–2 个工作日。</li>
+      </ul>
+    </div>
+  </section>
+
+  <section id="work">
+    <div class="wrap">
+      <div class="section-head" id="products">
+        <div>
+          <div class="year">Selected work · 2026.12</div>
+          <h2>精选作品</h2>
+          <p>三件可售数字商品在最前。建议定价均为 ¥99。工具链：Grok Imagine。位图与样片按实际交付标注。</p>
         </div>
       </div>
-    </section>
 
-    <section class="work" id="work" aria-labelledby="work-heading">
-      <div class="wrap">
-        <div class="section-head">
+      <div class="grid-3">
+        <article class="card" id="puffin-pop">
+          <div class="cover">
+            <img src="assets/products/puffin-pop/cover-1x1.png" alt="泡芙啵啵角色包 1:1 封面" width="1024" height="1024">
+          </div>
+          <div class="body">
+            <h3><a href="#puffin-pop-detail">泡芙啵啵</a></h3>
+            <div class="en">Puffin Pop · 品牌线稿吉祥物角色包</div>
+            <div class="price">建议定价 ¥99</div>
+            <p>泡芙啵啵（Puffin Pop）是虚构原创的圆润小鸟吉祥物角色包：海鹦式造型，奶油色肚皮、橙色小喙、点状眼睛、头上一小撮毛，干净线稿加平涂淡彩。工具链为 Grok Imagine，位图交付。</p>
+            <ul>
+              <li>设定图：正/侧/3/4 视图 + 表情。</li>
+              <li>四张姿势的透明底 PNG。</li>
+              <li>1:1 商品封面。</li>
+              <li>位图 PNG 交付。</li>
+            </ul>
+          </div>
+        </article>
+
+        <article class="card" id="lumonote">
+          <div class="cover">
+            <img src="assets/products/lumonote/cover-9x16.png" alt="露墨记 App 推广视觉套装 9:16 封面" width="720" height="1280">
+          </div>
+          <div class="body">
+            <h3><a href="#lumonote-detail">露墨记</a></h3>
+            <div class="en">LumoNote · App 推广视觉套装</div>
+            <div class="price">建议定价 ¥99</div>
+            <p>露墨记（LumoNote）是虚构笔记 App 的推广视觉套装：淡紫 + 薄荷绿、圆角卡片、轻微纸感、干净无衬线字。含弹窗、横幅、9:16 封面静帧，以及一段约 8.0 秒的 9:16 短预览。工具链为 Grok Imagine。</p>
+            <ul>
+              <li>弹窗静帧 1 张。</li>
+              <li>16:9 横幅，另含 728×90 与 300×250 构图静帧。</li>
+              <li>9:16 封面 1 张。</li>
+              <li>9:16 短预览 1 段，约 8.0 秒。</li>
+            </ul>
+          </div>
+        </article>
+
+        <article class="card" id="verdant-sip">
+          <div class="cover">
+            <img src="assets/products/verdant-sip/cover-9x16.png" alt="青屿饮竖版产品广告样片 9:16 封面" width="720" height="1280">
+          </div>
+          <div class="body">
+            <h3><a href="#verdant-detail">青屿饮</a></h3>
+            <div class="en">Verdant Sip · 竖版产品广告样片</div>
+            <div class="price">建议定价 ¥99</div>
+            <p>青屿饮（Verdant Sip）是虚构气泡植物饮的 9:16 竖版广告样片：青绿色 + 奶油色，自然光、浅景深、干净商业食品造型。工具链为 Grok Imagine。这是规格样片，不是整支广告成片。</p>
+            <ul>
+              <li>1 条 9:16 竖版样片，约 8.0 秒。</li>
+              <li>1 张 9:16 封面。</li>
+              <li>不包含配音、精确字幕或可编辑工程。</li>
+            </ul>
+          </div>
+        </article>
+      </div>
+
+      <article class="detail" id="puffin-pop-detail">
+        <h3>泡芙啵啵 · 设定图与姿势</h3>
+        <p class="lead">建议定价 ¥99。设定图与四张姿势为透明底 PNG，下面衬浅色底以显示透明区域。位图交付，画面以线稿和平涂淡彩呈现。</p>
+        <div class="trans-board" style="max-width:560px;">
+          <img src="assets/products/puffin-pop/character-sheet.png" alt="泡芙啵啵角色设定图，正侧三分之四视图与表情" width="1024" height="1024">
+        </div>
+        <div class="poses">
+          <div class="trans-board"><img src="assets/products/puffin-pop/pose-wave.png" alt="泡芙啵啵挥手姿势，透明底 PNG" width="586" height="724"></div>
+          <div class="trans-board"><img src="assets/products/puffin-pop/pose-cup.png" alt="泡芙啵啵抱杯姿势，透明底 PNG" width="573" height="714"></div>
+          <div class="trans-board"><img src="assets/products/puffin-pop/pose-walk.png" alt="泡芙啵啵提袋行走姿势，透明底 PNG" width="684" height="731"></div>
+          <div class="trans-board"><img src="assets/products/puffin-pop/pose-sticker.png" alt="泡芙啵啵贴纸风姿势，透明底 PNG" width="665" height="789"></div>
+        </div>
+      </article>
+
+      <article class="detail" id="lumonote-detail">
+        <h3>露墨记 · 静帧与短预览</h3>
+        <p class="lead">建议定价 ¥99。可读标题与 CTA 做在静帧上。短预览约 8.0 秒，点播放观看，不自动播放。</p>
+        <div class="lumo-stills">
+          <div class="frame"><img src="assets/products/lumonote/popup-1x1.png" alt="露墨记弹窗静帧，标题与 Start writing 按钮在画面上" width="1024" height="1024"></div>
+          <div class="frame"><img src="assets/products/lumonote/banner-16x9.png" alt="露墨记 16:9 横幅静帧" width="1280" height="720"></div>
+        </div>
+        <div class="lumo-small">
+          <img src="assets/products/lumonote/banner-728x90.png" alt="露墨记 728×90 横幅" width="728" height="90">
+          <img src="assets/products/lumonote/banner-300x250.png" alt="露墨记 300×250 横幅" width="300" height="250">
+        </div>
+        <div class="media-row">
+          <div class="vid-wrap">
+            <video controls playsinline preload="metadata" poster="assets/products/lumonote/preview-poster.jpg" aria-label="露墨记 9:16 短预览，约 8 秒">
+              <source src="assets/products/lumonote/preview-9x16.mp4" type="video/mp4">
+              你的浏览器无法播放这段视频。
+            </video>
+          </div>
           <div>
-            <h2 id="work-heading">Selected work</h2>
-            <p>Two 9:16 ecommerce spots and one 16:9 studio animation — cold-commerce, before/after serum, and a spec earbud film.</p>
+            <p class="play-note">9:16 · 约 8.0 秒 · 点按控件播放</p>
+            <p class="notice">说明：短预览约 8.0 秒。运动主要是画面与纸感光影的推近。可读标题与 CTA 做在上方静帧上，不保证视频画面里的文字精确可读。</p>
           </div>
         </div>
+      </article>
 
-        <div class="projects">
-          <!-- AeroSip -->
-          <article class="project" id="aerosip">
-            <div class="video-shell">
-              <span class="badge">9:16 · ~15s</span>
-              <video
-                controls
-                playsinline
-                preload="metadata"
-                poster=""
-                aria-label="AeroSip cold bottle ecommerce ad">
-                <source src="media/aerosip-c1a-final.mp4" type="video/mp4" />
-                Your browser does not support the video tag.
-              </video>
-            </div>
-            <div class="project-body">
-              <div class="tags">
-                <span class="tag">Cold-commerce</span>
-                <span class="tag">Product hero</span>
-                <span class="tag">Shop now CTA</span>
-              </div>
-              <h3>AeroSip — 24h cold bottle ad</h3>
-              <p class="blurb">
-                Ecommerce cold-drink / insulated bottle spot. Built to sell on scroll: open on the pain of warm drinks,
-                land the product hero, stack features, lifestyle proof, then a hard <strong>Shop now</strong> close.
-              </p>
-              <div class="process">
-                <h4>Process · edit beats</h4>
-                <ol class="beats">
-                  <li><span class="label">01 · Pain</span><span class="desc">Warm drink / missed cold — scroll-stopping opener</span></li>
-                  <li><span class="label">02 · Hero</span><span class="desc">Product reveal, condensation &amp; pack shot</span></li>
-                  <li><span class="label">03 · Features</span><span class="desc">24h cold claim + benefit line hits</span></li>
-                  <li><span class="label">04 · Lifestyle</span><span class="desc">In-use moments that feel shoppable</span></li>
-                  <li><span class="label">05 · CTA</span><span class="desc">Shop now — clear, on-brand, conversion-first</span></li>
-                </ol>
-              </div>
-              <div class="specs">
-                <span><strong>Format</strong> 9:16 vertical</span>
-                <span><strong>Length</strong> ~15 seconds</span>
-                <span><strong>Audio</strong> Mixed for feed</span>
-                <span><strong>Use</strong> Meta / TikTok / Reels</span>
-              </div>
-            </div>
-          </article>
-
-          <!-- LumaGlow -->
-          <article class="project" id="lumaglow">
-            <div class="video-shell">
-              <span class="badge">9:16 · ~15s</span>
-              <video
-                controls
-                playsinline
-                preload="metadata"
-                poster=""
-                aria-label="LumaGlow C-Boost Serum before after ecommerce ad">
-                <source src="media/lumaglow-c1b-final.mp4" type="video/mp4" />
-                Your browser does not support the video tag.
-              </video>
-            </div>
-            <div class="project-body">
-              <div class="tags">
-                <span class="tag">Before / After</span>
-                <span class="tag">UGC tone</span>
-                <span class="tag">Add to cart CTA</span>
-              </div>
-              <h3>LumaGlow — C-Boost Serum before/after</h3>
-              <p class="blurb">
-                Beauty ecommerce creative with a clear transformation arc. UGC-feel open, Day-7 before/after proof,
-                feature stack, then an unmistakable <strong>ADD TO CART</strong>.
-              </p>
-              <div class="process">
-                <h4>Process · edit beats</h4>
-                <ol class="beats">
-                  <li><span class="label">01 · UGC</span><span class="desc">Native, creator-style hook for trust</span></li>
-                  <li><span class="label">02 · B/A</span><span class="desc">Before → After Day 7 — visible result</span></li>
-                  <li><span class="label">03 · Features</span><span class="desc">Serum benefits timed to product shots</span></li>
-                  <li><span class="label">04 · CTA</span><span class="desc">ADD TO CART — ecommerce close</span></li>
-                </ol>
-              </div>
-              <div class="specs">
-                <span><strong>Format</strong> 9:16 vertical</span>
-                <span><strong>Length</strong> ~15 seconds</span>
-                <span><strong>Focus</strong> Before/after proof</span>
-                <span><strong>Use</strong> Meta / TikTok / Reels</span>
-              </div>
-            </div>
-          </article>
-
-          <!-- Orbita -->
-          <article class="project wide" id="orbita">
-            <div class="video-shell wide">
-              <span class="badge">16:9 · ~18s</span>
-              <video
-                controls
-                playsinline
-                preload="metadata"
-                poster=""
-                aria-label="Orbita In Orbit In Sync 3D product animation">
-                <source src="media/orbita-in-orbit.mp4" type="video/mp4" />
-                Your browser does not support the video tag.
-              </video>
-            </div>
-            <div class="project-body">
-              <div class="tags">
-                <span class="tag">Spec ad</span>
-                <span class="tag">3D CG</span>
-                <span class="tag">Product animation</span>
-              </div>
-              <h3>Orbita — In Orbit. In Sync.</h3>
-              <p class="blurb">
-                Original 3D CG studio spot for <strong>Orbita</strong>, a fictional premium wireless-earbud brand.
-                Two silver-white buds orbit above an open charging case, dock into the wells, then lock up on the
-                closed lid with the <strong>ORBITA</strong> wordmark and the line “In orbit. In sync.”
-                Portfolio spec — not a paid client campaign.
-              </p>
-              <div class="process">
-                <h4>Process · animation beats</h4>
-                <ol class="beats">
-                  <li><span class="label">01 · Orbit</span><span class="desc">Silver-white buds turn above the open case</span></li>
-                  <li><span class="label">02 · Dock</span><span class="desc">They drop and seat in the charging wells</span></li>
-                  <li><span class="label">03 · Hero</span><span class="desc">Open-case hold, status light on</span></li>
-                  <li><span class="label">04 · Close</span><span class="desc">Lid shuts onto the ORBITA wordmark</span></li>
-                  <li><span class="label">05 · CTA</span><span class="desc">End card — “In orbit. In sync.”</span></li>
-                </ol>
-              </div>
-              <div class="specs">
-                <span><strong>Format</strong> 16:9 widescreen</span>
-                <span><strong>Length</strong> ~18 seconds</span>
-                <span><strong>Medium</strong> 3D CG studio</span>
-                <span><strong>Use</strong> Portfolio spec</span>
-              </div>
-            </div>
-          </article>
-        </div>
-      </div>
-    </section>
-
-    <section class="skills" id="skills" aria-labelledby="skills-heading">
-      <div class="wrap">
-        <div class="section-head">
+      <article class="detail" id="verdant-detail">
+        <h3>青屿饮 · 样片</h3>
+        <p class="lead">建议定价 ¥99。按规格样片交付，不是整支广告成片。片长约 8.0 秒。点播放观看，不自动播放。不包含配音、精确字幕或可编辑工程。</p>
+        <div class="media-row">
+          <div class="vid-wrap">
+            <video controls playsinline preload="metadata" poster="assets/products/verdant-sip/preview-poster.jpg" aria-label="青屿饮 9:16 广告样片，约 8 秒">
+              <source src="assets/products/verdant-sip/preview-9x16.mp4" type="video/mp4">
+              你的浏览器无法播放这段视频。
+            </video>
+          </div>
           <div>
-            <h2 id="skills-heading">What I bring</h2>
-            <p>Story, proof, and an AI-assisted edit — the same process across the spots below.</p>
+            <p class="play-note">9:16 · 约 8.0 秒 · 规格样片 · 点按控件播放</p>
+            <p class="notice">说明：本条是样片，不是完成的整支广告。片长约 8.0 秒。不提供配音、精确字幕或可编辑工程。柠檬落入时罐口有短暂残影，作为样片可接受。</p>
           </div>
         </div>
-        <div class="skills-grid">
-          <div class="skill-card">
-            <h3>Ecommerce storytelling</h3>
-            <p>Pain → hero → features → lifestyle → CTA. Cuts paced for paid social retention and conversion.</p>
-          </div>
-          <div class="skill-card">
-            <h3>Before / after mastery</h3>
-            <p>Clean splits, Day-N proof, and UGC-native framing so results feel believable — not overproduced.</p>
-          </div>
-          <div class="skill-card">
-            <h3>AI-assisted pipeline</h3>
-            <p>Fast iteration with AI gen + editorial polish: captions, rhythm, pack shots, and on-screen CTAs.</p>
-          </div>
-        </div>
-      </div>
-    </section>
+      </article>
+    </div>
+  </section>
 
-    <section id="contact" aria-labelledby="contact-heading">
-      <div class="wrap">
-        <div class="contact-box">
-          <div>
-            <h2 id="contact-heading">Happy to share more cuts</h2>
-            <p>
-              This is a standing portfolio of product and ecommerce spots.
-              Happy to share more cuts, or walk through how a spot was built.
-            </p>
-          </div>
-          <div class="contact-actions">
-            <a class="btn btn-primary" href="mailto:hello@framecraft.studio?subject=Portfolio%20inquiry">Email me</a>
-            <a class="btn btn-ghost" href="#work">Rewatch work</a>
-          </div>
+  <section class="case" id="cases">
+    <div class="wrap">
+      <div class="year">2026.11.30</div>
+      <h2 id="booking">iPhone 预约应用的弹窗/横幅概念套装</h2>
+      <div class="case-copy">
+        <p>iPhone 预约应用的弹窗/横幅概念套装，是我自己的概念稿：含 3D 破框弹窗、728×90 动画横幅（纯 CSS 循环 + GIF）、300×250 侧栏，以及一套作品集式总览。面向美容/预约类 iPhone 应用的拦截式广告概念，强调痛点钩子与预约转化。属于概念展示，非已上线投放。</p>
+      </div>
+      <div class="frame">
+        <img src="assets/cases/booking-showcase.jpg" alt="概念套装总览：破框弹窗、动画横幅与侧栏广告排布" width="1600" height="1323">
+      </div>
+      <div class="split">
+        <div class="frame">
+          <img src="assets/cases/booking-popup.jpg" alt="3D 破框弹窗概念，强调一键预约" width="1400" height="885">
+        </div>
+        <div class="frame">
+          <img src="assets/cases/booking-sidebar.jpg" alt="300×250 侧栏广告概念" width="600" height="502">
         </div>
       </div>
-    </section>
-  </main>
+      <div class="banner-frame">
+        <img src="assets/cases/booking-banner.gif" alt="728×90 动画横幅循环预览" width="728" height="90">
+        <div class="caption">728×90 动画横幅 GIF 预览（另有纯 CSS 循环稿）。</div>
+      </div>
+    </div>
+  </section>
+
+  <section class="case" id="lightning">
+    <div class="wrap">
+      <div class="year">三维 / 数字孪生 · 2026.11.27</div>
+      <h2>雷电防护全息可视化系统</h2>
+      <div class="case-copy">
+        <p>雷电防护全息可视化系统，展示的是三维场景与实时界面可视化能力，不是广告片。这里只使用已经遮盖系统名称的场景静帧，画面来自 2026-11-27 的案例裁切。页面不嵌入视频。案例说明场景搭建与界面信息如何呈现，不指向具体业主。</p>
+      </div>
+      <div class="zy-grid">
+        <div>
+          <img src="assets/cases/lightning-still-01.jpg" alt="已遮盖系统名称的三维场景总览静帧" width="1400" height="723">
+          <div class="caption">场景总览静帧。系统名称已遮盖，由 2026-11-27 案例画面裁切。</div>
+        </div>
+        <div class="stack">
+          <img src="assets/cases/lightning-still-02.jpg" alt="已遮盖标题的厂区建筑与预警界面静帧" width="1400" height="723">
+          <img src="assets/cases/lightning-still-03.jpg" alt="已遮盖标题的地形与设备布局静帧" width="1400" height="723">
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="films">
+    <div class="wrap">
+      <div class="section-head">
+        <div>
+          <div class="year">Earlier films · kept on this page</div>
+          <h2>既有成片</h2>
+          <p>两支 9:16 电商短片与一支 16:9 工作室规格片。故事与剪辑节奏保持原样，点播放观看，不自动播放。</p>
+        </div>
+      </div>
+
+      <div class="films">
+        <article class="film" id="aerosip" lang="en">
+          <div class="vid-wrap">
+            <video controls playsinline preload="metadata" poster="media/aerosip-poster.jpg" aria-label="AeroSip cold bottle ecommerce ad">
+              <source src="media/aerosip-c1a-final.mp4" type="video/mp4">
+              Your browser does not support the video tag.
+            </video>
+            <p class="play-note">9:16 · ~15s · press play</p>
+          </div>
+          <div>
+            <div class="tags">
+              <span class="tag">Cold-commerce</span>
+              <span class="tag">Product hero</span>
+              <span class="tag">Shop now CTA</span>
+            </div>
+            <h3>AeroSip — 24h cold bottle ad</h3>
+            <p class="blurb">Ecommerce cold-drink / insulated bottle spot. Built to sell on scroll: open on the pain of warm drinks, land the product hero, stack features, lifestyle proof, then a hard <strong>Shop now</strong> close.</p>
+            <div class="process">
+              <h4>Process · edit beats</h4>
+              <ol class="beats">
+                <li><span class="label">01 · Pain</span><span class="desc">Warm drink / missed cold — scroll-stopping opener</span></li>
+                <li><span class="label">02 · Hero</span><span class="desc">Product reveal, condensation &amp; pack shot</span></li>
+                <li><span class="label">03 · Features</span><span class="desc">24h cold claim + benefit line hits</span></li>
+                <li><span class="label">04 · Lifestyle</span><span class="desc">In-use moments that feel shoppable</span></li>
+                <li><span class="label">05 · CTA</span><span class="desc">Shop now — clear, on-brand, conversion-first</span></li>
+              </ol>
+            </div>
+            <div class="specs">
+              <span><strong>Format</strong> 9:16 vertical</span>
+              <span><strong>Length</strong> ~15 seconds</span>
+              <span><strong>Audio</strong> Mixed for feed</span>
+              <span><strong>Use</strong> Meta / TikTok / Reels</span>
+            </div>
+          </div>
+        </article>
+
+        <article class="film" id="lumaglow" lang="en">
+          <div class="vid-wrap">
+            <video controls playsinline preload="metadata" poster="media/lumaglow-poster.jpg" aria-label="LumaGlow C-Boost Serum before after ecommerce ad">
+              <source src="media/lumaglow-c1b-final.mp4" type="video/mp4">
+              Your browser does not support the video tag.
+            </video>
+            <p class="play-note">9:16 · ~15s · press play</p>
+          </div>
+          <div>
+            <div class="tags">
+              <span class="tag">Before / After</span>
+              <span class="tag">UGC tone</span>
+              <span class="tag">Add to cart CTA</span>
+            </div>
+            <h3>LumaGlow — C-Boost Serum before/after</h3>
+            <p class="blurb">Beauty ecommerce creative with a clear transformation arc. UGC-feel open, Day-7 before/after proof, feature stack, then an unmistakable <strong>ADD TO CART</strong>.</p>
+            <div class="process">
+              <h4>Process · edit beats</h4>
+              <ol class="beats">
+                <li><span class="label">01 · UGC</span><span class="desc">Native, creator-style hook for trust</span></li>
+                <li><span class="label">02 · B/A</span><span class="desc">Before → After Day 7 — visible result</span></li>
+                <li><span class="label">03 · Features</span><span class="desc">Serum benefits timed to product shots</span></li>
+                <li><span class="label">04 · CTA</span><span class="desc">ADD TO CART — ecommerce close</span></li>
+              </ol>
+            </div>
+            <div class="specs">
+              <span><strong>Format</strong> 9:16 vertical</span>
+              <span><strong>Length</strong> ~15 seconds</span>
+              <span><strong>Focus</strong> Before/after proof</span>
+              <span><strong>Use</strong> Meta / TikTok / Reels</span>
+            </div>
+          </div>
+        </article>
+
+        <article class="film wide" id="orbita" lang="en">
+          <div class="vid-wrap">
+            <video controls playsinline preload="metadata" poster="media/orbita-poster.jpg" aria-label="Orbita In Orbit In Sync 3D product animation">
+              <source src="media/orbita-in-orbit.mp4" type="video/mp4">
+              Your browser does not support the video tag.
+            </video>
+            <p class="play-note">16:9 · ~18s · press play</p>
+          </div>
+          <div>
+            <div class="tags">
+              <span class="tag">Spec ad</span>
+              <span class="tag">3D CG</span>
+              <span class="tag">Product animation</span>
+            </div>
+            <h3>Orbita — In Orbit. In Sync.</h3>
+            <p class="blurb">Original 3D CG studio spot for <strong>Orbita</strong>, a fictional premium wireless-earbud brand. Two silver-white buds orbit above an open charging case, dock into the wells, then lock up on the closed lid with the <strong>ORBITA</strong> wordmark and the line “In orbit. In sync.” Portfolio spec — not a paid client campaign.</p>
+            <div class="process">
+              <h4>Process · animation beats</h4>
+              <ol class="beats">
+                <li><span class="label">01 · Orbit</span><span class="desc">Silver-white buds turn above the open case</span></li>
+                <li><span class="label">02 · Dock</span><span class="desc">They drop and seat in the charging wells</span></li>
+                <li><span class="label">03 · Hero</span><span class="desc">Open-case hold, status light on</span></li>
+                <li><span class="label">04 · Close</span><span class="desc">Lid shuts onto the ORBITA wordmark</span></li>
+                <li><span class="label">05 · CTA</span><span class="desc">End card — “In orbit. In sync.”</span></li>
+              </ol>
+            </div>
+            <div class="specs">
+              <span><strong>Format</strong> 16:9 widescreen</span>
+              <span><strong>Length</strong> ~18 seconds</span>
+              <span><strong>Medium</strong> 3D CG studio</span>
+              <span><strong>Use</strong> Portfolio spec</span>
+            </div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="contact" aria-labelledby="contact-heading">
+    <div class="wrap">
+      <h2 id="contact-heading">联系</h2>
+      <p>本页是 Kimberli Tail 的公开作品集，2026 年 12 月更新。作品可在页面内直接查看与播放。</p>
+    </div>
+  </section>
 
   <footer class="site">
     <div class="wrap foot">
-      <p>© 2026 FrameCraft Studio · Product video portfolio</p>
+      <div>Kimberli Tail · December 2026</div>
+      <div>公开作品集</div>
     </div>
   </footer>
 </body>
